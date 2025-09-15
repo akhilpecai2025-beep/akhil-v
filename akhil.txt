@@ -1,1 +1,25 @@
-h ifrhtrjuyukjkjy
+name:akhil.v
+age:17
+gender:male
+mother name:sudha.s
+father name:vinoth kumar.r
+mobile no:9600902861
+mother tongue:tamil
+language knows:tamil,english
+name of the college:panimalar college of engineering
+sudent mobile no:8754329603
+sslc obtained marks:336
+hsc obtained mark:509
+community:MBC
+caste:NAVITHAR
+religion:hindu
+name of the school :mtv matric hr sec school
+student roll no:2025pecai447
+courses:B.TECH
+department:aids
+year of passing:2025
+section:f
+addres:1/92 mel karadiguri(vill) (post),
+krishnagiri(dist)
+635001,
+
